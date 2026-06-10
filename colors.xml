@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark forest green background -->
+    <color name="forestDark">#111C14</color>
+
+    <!-- Slightly lighter card background -->
+    <color name="cardBackground">#1E2E21</color>
+
+    <!-- Campfire orange accent -->
+    <color name="campfireOrange">#F4A300</color>
+
+    <!-- White text -->
+    <color name="textLight">#F0F4F0</color>
+
+    <!-- Subtle divider -->
+    <color name="dividerColor">#2A3E2D</color>
+
+    <!-- Default Android colors (required) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

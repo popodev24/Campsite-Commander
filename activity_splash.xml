@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/forestDark"
+    android:padding="32dp">
+
+    <!-- Campfire emoji icon -->
+    <TextView
+        android:id="@+id/tvSplashIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔥"
+        android:textSize="80sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/tvSplashTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Campsite Commander"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/campfireOrange"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tvSplashSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your outdoor gear commander"
+        android:textSize="14sp"
+        android:textColor="@color/textLight"
+        android:alpha="0.7"/>
+
+</LinearLayout>

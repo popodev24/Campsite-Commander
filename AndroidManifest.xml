@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.campsitecommander">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Campsite Commander"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CampsiteCommander">
+
+        <!--This is the entry point of the launcher -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CampsiteCommander.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- This is the main screen -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"/>
+
+        <!-- DETAILED VIEW SCREEN -->
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false"/>
+
+        <!-- ADD ITEM SCREEN -->
+        <activity
+            android:name=".AddItemActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+    </application>
+
+</manifest>

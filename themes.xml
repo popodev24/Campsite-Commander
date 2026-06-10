@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme -->
+    <style name="Theme.CampsiteCommander" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/campfireOrange</item>
+        <item name="colorPrimaryVariant">@color/forestDark</item>
+        <item name="colorOnPrimary">@color/forestDark</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/campfireOrange</item>
+        <item name="colorSecondaryVariant">@color/cardBackground</item>
+        <item name="colorOnSecondary">@color/forestDark</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/forestDark</item>
+        <item name="colorSurface">@color/cardBackground</item>
+        <item name="colorOnSurface">@color/textLight</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/forestDark</item>
+        <item name="android:navigationBarColor">@color/forestDark</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/textLight</item>
+        <item name="android:textColorSecondary">@color/textLight</item>
+    </style>
+
+    <!-- Splash screen theme (no action bar, full screen feel) -->
+    <style name="Theme.CampsiteCommander.Splash" parent="Theme.CampsiteCommander">
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+</resources>
